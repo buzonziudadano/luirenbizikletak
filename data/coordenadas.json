@@ -808,5 +808,35 @@
   "lat": 42.855377,
   "lon": -2.681579,
   "precision": "portal"
+ },
+ "Gorbea 22": {
+  "lat": 42.850529,
+  "lon": -2.679706,
+  "precision": "portal"
+ },
+ "Sancho el sabio 10": {
+  "lat": 42.847568,
+  "lon": -2.679574,
+  "precision": "portal"
+ },
+ "Avenida gasteiz 28 | madre vedruna": {
+  "lat": 42.84607,
+  "lon": -2.681769,
+  "precision": "portal"
+ },
+ "Madre vedruna | avenida gasteiz 28": {
+  "lat": 42.846072,
+  "lon": -2.680664,
+  "precision": "calle"
+ },
+ "Lascaray 5": {
+  "lat": 42.844242,
+  "lon": -2.682472,
+  "precision": "calle"
+ },
+ "Correria 131": {
+  "lat": 42.850393,
+  "lon": -2.673624,
+  "precision": "portal"
  }
 }

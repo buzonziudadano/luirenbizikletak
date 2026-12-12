@@ -16,6 +16,7 @@ Avenida Gasteiz 78
 Avenida Gasteiz 82
 Avenida Gasteiz 84
 Avenida Gasteiz 90
+Avenida gasteiz 28 | madre vedruna
 Badaia 1
 Badaia 18
 Badaia 3
@@ -46,6 +47,7 @@ Coronación
 Coronación 10
 Coronación 14
 Coronación 9
+Correria 131
 Cruz Blanca 2
 Cruz blanca 2
 Dato 11 | General Álava 7
@@ -63,6 +65,7 @@ Fueros 24
 Galicia 10
 Gorbea 16
 Gorbea 20
+Gorbea 22
 Gorbea 24
 Gorbea 26
 Gorbea 30
@@ -78,12 +81,14 @@ Gorbea 54
 Hotel Ciudad de Vitoria
 Julián de Apraiz 1 | Coronación
 Lascaray 2
+Lascaray 5
 Lazkaray 2
 Lehendakari agirre
 Logroño 2
 Londres | Avenida 8 de Marzo
 Los Herrán 31
 Luis Heintz (colegio Marianistas)
+Madre vedruna | avenida gasteiz 28
 Magdalena | Vicente Goikoetxea
 Monseñor Estenaga 8
 Nicaragua 4
@@ -134,6 +139,7 @@ San Francisco 9
 San Ignacio de Loyola 1
 San viator 9
 Sancho el Sabio 2
+Sancho el sabio 10
 Sancho el sabio 17
 Serafin ajuria | beato tomas de zumarraga
 Serafín Ajuria 13 | Beato Tomás de Zumárraga
