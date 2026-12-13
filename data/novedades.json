@@ -1,19 +1,23 @@
 {
- "fecha": "2026-12-12",
+ "fecha": "2026-12-13",
  "nuevos": [
-  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390943&claveAsuntoGestorCom=828635&claveAreaCom=",
-  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390944&claveAsuntoGestorCom=828636&claveAreaCom=",
-  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390945&claveAsuntoGestorCom=828637&claveAreaCom=",
-  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390946&claveAsuntoGestorCom=828638&claveAreaCom=",
-  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390947&claveAsuntoGestorCom=828639&claveAreaCom=",
-  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390948&claveAsuntoGestorCom=828640&claveAreaCom=",
-  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390949&claveAsuntoGestorCom=828641&claveAreaCom=",
-  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390950&claveAsuntoGestorCom=828642&claveAreaCom=",
-  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390951&claveAsuntoGestorCom=828643&claveAreaCom=",
-  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390952&claveAsuntoGestorCom=828644&claveAreaCom="
+  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390995&claveAsuntoGestorCom=828687&claveAreaCom=",
+  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390994&claveAsuntoGestorCom=828686&claveAreaCom=",
+  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390993&claveAsuntoGestorCom=828685&claveAreaCom=",
+  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390992&claveAsuntoGestorCom=828684&claveAreaCom=",
+  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390991&claveAsuntoGestorCom=828683&claveAreaCom=",
+  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390990&claveAsuntoGestorCom=828682&claveAreaCom=",
+  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390988&claveAsuntoGestorCom=828680&claveAreaCom=",
+  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390987&claveAsuntoGestorCom=828679&claveAreaCom=",
+  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390986&claveAsuntoGestorCom=828678&claveAreaCom=",
+  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390984&claveAsuntoGestorCom=828676&claveAreaCom=",
+  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390981&claveAsuntoGestorCom=828673&claveAreaCom="
  ],
  "sin_ubicacion": [
-  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390945&claveAsuntoGestorCom=828637&claveAreaCom="
+  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390991&claveAsuntoGestorCom=828683&claveAreaCom=",
+  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=390990&claveAsuntoGestorCom=828682&claveAreaCom="
  ],
- "direcciones_no_encontradas": []
+ "direcciones_no_encontradas": [
+  "Villa suso"
+ ]
 }

@@ -43,6 +43,8 @@ Cantón de San Roque | Herrería
 Cantón de la Soledad | Zapatería
 Cercas Bajas 4
 Colegio San Prudencio
+Coronacion 16
+Coronacion 18
 Coronación
 Coronación 10
 Coronación 14
@@ -91,6 +93,7 @@ Luis Heintz (colegio Marianistas)
 Madre vedruna | avenida gasteiz 28
 Magdalena | Vicente Goikoetxea
 Monseñor Estenaga 8
+Monseñor estenaga 8
 Nicaragua 4
 Nicaragua 6
 Nueva Fuera 1
@@ -98,12 +101,15 @@ Nueva Fuera 17
 Nueva Fuera 23
 Nueva Fuera 6
 Obispo ballester 7
+Olaguibel 19
+Olaguibel 6
 Olaguíbel (Delegación de Hacienda)
 Paraguay 5
 Paraguay 5 | Puerto Rico
 Pasaje de San Pedro
 Pasaje de las Antillas | Honduras
 Pedro Orbea 10
+Pedro orbea 10
 Perú 2 | Domingo Beltrán
 Plaza Pascual de Andagoya
 Plaza Pascual de Andagoya 1
@@ -124,6 +130,7 @@ Portal de Arriaga 12
 Portal de Arriaga 9
 Portal de Castilla 1
 Portal de arriaga 12
+Portal de arriaga 9
 Portal de betoño 6
 Puerto Rico 2
 Ramiro de Maeztu 16 | Samaniego
@@ -137,6 +144,7 @@ Samaniego 6
 San Francisco 18
 San Francisco 9
 San Ignacio de Loyola 1
+San ignacio de loyola 2
 San viator 9
 Sancho el Sabio 2
 Sancho el sabio 10

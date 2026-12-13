@@ -838,5 +838,45 @@
   "lat": 42.850393,
   "lon": -2.673624,
   "precision": "portal"
+ },
+ "Olaguibel 6": {
+  "lat": 42.846332,
+  "lon": -2.670345,
+  "precision": "portal"
+ },
+ "Olaguibel 19": {
+  "lat": 42.846361,
+  "lon": -2.669055,
+  "precision": "portal"
+ },
+ "Pedro orbea 10": {
+  "lat": 42.851595,
+  "lon": -2.668179,
+  "precision": "portal"
+ },
+ "San ignacio de loyola 2": {
+  "lat": 42.852715,
+  "lon": -2.671528,
+  "precision": "portal"
+ },
+ "Monseñor estenaga 8": {
+  "lat": 42.851923,
+  "lon": -2.667511,
+  "precision": "portal"
+ },
+ "Portal de arriaga 9": {
+  "lat": 42.852912,
+  "lon": -2.673475,
+  "precision": "portal"
+ },
+ "Coronacion 18": {
+  "lat": 42.852698,
+  "lon": -2.674638,
+  "precision": "portal"
+ },
+ "Coronacion 16": {
+  "lat": 42.852643,
+  "lon": -2.674873,
+  "precision": "portal"
  }
 }
