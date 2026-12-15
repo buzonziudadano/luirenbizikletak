@@ -878,5 +878,30 @@
   "lat": 42.852643,
   "lon": -2.674873,
   "precision": "portal"
+ },
+ "Siervas de jesus 47": {
+  "lat": 42.851211,
+  "lon": -2.674358,
+  "precision": "portal"
+ },
+ "Siervas de jesus 28": {
+  "lat": 42.850528,
+  "lon": -2.674561,
+  "precision": "portal"
+ },
+ "Vicente goikoetxea | magdalena": {
+  "lat": 42.845768,
+  "lon": -2.676582,
+  "precision": "esquina"
+ },
+ "Cercas bajas 4": {
+  "lat": 42.847808,
+  "lon": -2.676037,
+  "precision": "portal"
+ },
+ "Gorbea 35 | navarro villoslada": {
+  "lat": 42.853229,
+  "lon": -2.679412,
+  "precision": "portal"
  }
 }

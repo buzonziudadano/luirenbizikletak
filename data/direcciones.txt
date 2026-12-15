@@ -42,6 +42,7 @@ Cantón de San Francisco Javier 8
 Cantón de San Roque | Herrería
 Cantón de la Soledad | Zapatería
 Cercas Bajas 4
+Cercas bajas 4
 Colegio San Prudencio
 Coronacion 16
 Coronacion 18
@@ -74,6 +75,7 @@ Gorbea 30
 Gorbea 31
 Gorbea 32
 Gorbea 35 | Navarro Villoslada
+Gorbea 35 | navarro villoslada
 Gorbea 37
 Gorbea 4
 Gorbea 41
@@ -153,6 +155,8 @@ Serafin ajuria | beato tomas de zumarraga
 Serafín Ajuria 13 | Beato Tomás de Zumárraga
 Siervas de jesus 10
 Siervas de jesus 22
+Siervas de jesus 28
+Siervas de jesus 47
 Simon de anda 19
 Simón de Anda
 Simón de Anda 2
@@ -174,3 +178,4 @@ Tenerías 9
 Venezuela
 Venezuela 1
 Venezuela 2
+Vicente goikoetxea | magdalena

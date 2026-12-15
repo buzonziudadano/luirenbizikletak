@@ -1,6 +1,25 @@
 {
- "fecha": "2026-12-14",
- "nuevos": [],
- "sin_ubicacion": [],
- "direcciones_no_encontradas": []
+ "fecha": "2026-12-15",
+ "nuevos": [
+  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391095&claveAsuntoGestorCom=828829&claveAreaCom=",
+  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391105&claveAsuntoGestorCom=828843&claveAreaCom=",
+  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391108&claveAsuntoGestorCom=828848&claveAreaCom=",
+  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391110&claveAsuntoGestorCom=828850&claveAreaCom=",
+  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391114&claveAsuntoGestorCom=828854&claveAreaCom=",
+  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391115&claveAsuntoGestorCom=828855&claveAreaCom=",
+  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391116&claveAsuntoGestorCom=828857&claveAreaCom=",
+  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391118&claveAsuntoGestorCom=828859&claveAreaCom=",
+  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391119&claveAsuntoGestorCom=828860&claveAreaCom=",
+  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391122&claveAsuntoGestorCom=828863&claveAreaCom=",
+  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391123&claveAsuntoGestorCom=828864&claveAreaCom=",
+  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391124&claveAsuntoGestorCom=828865&claveAreaCom="
+ ],
+ "sin_ubicacion": [
+  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391110&claveAsuntoGestorCom=828850&claveAreaCom=",
+  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391115&claveAsuntoGestorCom=828855&claveAreaCom=",
+  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391124&claveAsuntoGestorCom=828865&claveAreaCom="
+ ],
+ "direcciones_no_encontradas": [
+  "Sancho el sabion 18"
+ ]
 }
