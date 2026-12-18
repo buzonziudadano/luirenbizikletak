@@ -903,5 +903,20 @@
   "lat": 42.853229,
   "lon": -2.679412,
   "precision": "portal"
+ },
+ "Paraguay 17": {
+  "lat": 42.859243,
+  "lon": -2.678222,
+  "precision": "portal"
+ },
+ "Paraguay 23": {
+  "lat": 42.859757,
+  "lon": -2.678107,
+  "precision": "portal"
+ },
+ "Plaza de la constitucion 5": {
+  "lat": 42.85582,
+  "lon": -2.679459,
+  "precision": "plaza"
  }
 }

@@ -106,6 +106,8 @@ Obispo ballester 7
 Olaguibel 19
 Olaguibel 6
 Olaguíbel (Delegación de Hacienda)
+Paraguay 17
+Paraguay 23
 Paraguay 5
 Paraguay 5 | Puerto Rico
 Pasaje de San Pedro
@@ -122,6 +124,7 @@ Plaza de San Antón 7
 Plaza de la Constitución 3
 Plaza de la Constitución 8
 Plaza de la Provincia
+Plaza de la constitucion 5
 Plaza de la constitucion 8
 Plaza de los Abogados de Oficio
 Plaza del Arca
