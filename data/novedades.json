@@ -1,13 +1,6 @@
 {
- "fecha": "2026-12-18",
- "nuevos": [
-  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391398&claveAsuntoGestorCom=829371&claveAreaCom=",
-  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391399&claveAsuntoGestorCom=829372&claveAreaCom=",
-  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391409&claveAsuntoGestorCom=829390&claveAreaCom=",
-  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391418&claveAsuntoGestorCom=829414&claveAreaCom="
- ],
- "sin_ubicacion": [
-  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391409&claveAsuntoGestorCom=829390&claveAreaCom="
- ],
+ "fecha": "2026-12-19",
+ "nuevos": [],
+ "sin_ubicacion": [],
  "direcciones_no_encontradas": []
 }
