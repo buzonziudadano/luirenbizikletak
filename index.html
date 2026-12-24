@@ -311,6 +311,7 @@ bO.hidden = new Intl.DateTimeFormat('en-CA', {timeZone:'Europe/Madrid', year:'nu
 bO.onclick = () => { opariak(true); opX.focus(); };
 opX.onclick = () => { opariak(false); map.fitBounds(L.latLngBounds(all.map(m => m.getLatLng())).pad(.05), PAD()); bO.focus(); };
 [...opL.children].forEach((b, i) => b.onclick = () => lotea(lotSel === i ? -1 : i));
+if (!bO.hidden) opariak(true);  // Gabonetan, opariekin ireki
 // argazki lokala ez badago, Udalaren webgunekoa erabili
 document.addEventListener('error', e => { const im = e.target; if (im.tagName === 'IMG' && im.dataset.r && im.src !== im.dataset.r) im.src = im.dataset.r; }, true);
 document.addEventListener('click', e => { const im = e.target.closest('.pp img'); if (im){ lb.querySelector('img').src = im.currentSrc || im.src; lb.classList.add('on'); } });
