@@ -918,5 +918,10 @@
   "lat": 42.85582,
   "lon": -2.679459,
   "precision": "plaza"
+ },
+ "Domingo beltran 41": {
+  "lat": 42.853978,
+  "lon": -2.676762,
+  "precision": "portal"
  }
 }

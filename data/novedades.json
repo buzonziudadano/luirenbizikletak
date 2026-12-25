@@ -1,6 +1,8 @@
 {
- "fecha": "2026-12-24",
- "nuevos": [],
+ "fecha": "2026-12-25",
+ "nuevos": [
+  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=391842&claveAsuntoGestorCom=830021&claveAreaCom="
+ ],
  "sin_ubicacion": [],
  "direcciones_no_encontradas": []
 }
