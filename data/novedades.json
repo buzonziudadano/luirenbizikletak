@@ -1,10 +1,6 @@
 {
- "fecha": "2026-12-30",
- "nuevos": [
-  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=392143&claveAsuntoGestorCom=830378&claveAreaCom="
- ],
- "sin_ubicacion": [
-  "https://www.vitoria-gasteiz.org/wb021/was/comentarioAction.do?idioma=es&accion=verComentarios&claveAsuntoCom=392143&claveAsuntoGestorCom=830378&claveAreaCom="
- ],
+ "fecha": "2026-12-31",
+ "nuevos": [],
+ "sin_ubicacion": [],
  "direcciones_no_encontradas": []
 }
